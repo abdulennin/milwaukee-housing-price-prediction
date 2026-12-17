@@ -1,6 +1,7 @@
 # Milwaukee Housing Price Prediction
 
 **Authors:** Abdul Ennin & Mosa Abduljalil
+
 **Course:** Data Mining and Machine Learning, Marquette University
 
 ## Overview
